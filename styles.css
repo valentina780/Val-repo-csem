@@ -64,7 +64,7 @@ h1{font-size:1.4rem}h2{font-size:1rem}h3{font-size:1rem;margin-top:1em}
   color:var(--gold);text-shadow:0 1px 0 rgba(0,0,0,.6);
 }
 .topbar h1::before{content:"♠";content:"♠"/"";margin-right:.45em;font-size:.8em;color:var(--gold-hi)}
-.turn-info{grid-area:turn;margin:0;font-weight:600;font-size:.92rem;color:var(--cream);letter-spacing:.02em}
+.turn-info{grid-area:turn;margin:0;font-weight:700;font-size:.92rem;color:var(--cream);letter-spacing:.02em}
 .top-actions{grid-area:actions;display:flex;gap:8px}
 
 .scoreboard{grid-area:score;display:grid;grid-template-columns:1fr 1fr;gap:10px}
