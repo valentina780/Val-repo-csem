@@ -22,7 +22,7 @@ function cardPoints(c) {
 
 function createDeck() {
   const ids = [];
-  for (let d = 1; d <= 2; d++) {
+  for (let d = 1; d <= 5; d++) {
     for (const s of SUITS) for (const r of RANKS) { const id = `d${d}-${s}-${r}`; CARDS[id] = { id, suit: s, rank: r }; ids.push(id); }
     for (let j = 1; j <= 2; j++) { const id = `d${d}-JK-${j}`; CARDS[id] = { id, suit: null, rank: 'JOKER' }; ids.push(id); }
   }
